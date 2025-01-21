@@ -1,0 +1,16 @@
+#
+Motor speed = 10rpm 
+# 
+Motor rated torque = 7 Kg-cm
+#
+Voltage = 12V
+#
+1Kg-cm = 0.0981 Nm
+#
+Torque(T) = 0.0981*7 = 0.6867 Nm
+#
+Power(P) = Torque* ω = 0.6867*(2*pi*10/60)= 0.72W
+#
+I = P/V =0.06A
+#
+rpm = P*60/(2*pi*T)=10rpm.
